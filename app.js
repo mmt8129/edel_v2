@@ -2135,21 +2135,8 @@ window.addEventListener('DOMContentLoaded', () => {
         return;
     }
 
-    let savedState = null;
-    try {
-        savedState = JSON.parse(localStorage.getItem(ACTIVE_VIEW_STORAGE_KEY) || "null");
-    } catch (e) {}
-
-    if (savedState?.type === "bottomTab" && savedState.value && BOTTOM_TAB_SCREENS[savedState.value]) {
-        navigateTo('home');
-        openBottomTab(savedState.value);
-        refreshCurrentPage();
-    } else if (savedState?.type === "screen" && savedState.value) {
-        navigateTo(savedState.value);
-        if (savedState.value !== 'home') refreshCurrentPage();
-    } else {
-        navigateTo('home');
-    }
+        localStorage.removeItem(ACTIVE_VIEW_STORAGE_KEY);
+    navigateTo('home');
 });
 
 // --- AYARCI ATAMALARI ---
