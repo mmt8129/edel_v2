@@ -182,13 +182,16 @@
 
     <!-- KAYIT GİRİŞİ EKRANI -->
     <div id="kayitGirisScreen" class="page-container hidden" style="padding: 0; max-width: 100%;">
-        <div class="kayit-sticky-bar" id="kayitStickyBar">
-            <div class="kayit-stats">
-                <span>📊 Toplam: <span id="kgTotalCount">0</span></span>
-                <span>✅ Seçilen: <span id="kgSelectedCount">0</span></span>
-                <span>❌ Kalan: <span id="kgUnselectedCount">0</span></span>
+                <div class="kayit-sticky-bar" id="kayitStickyBar">
+            <div id="kayitBarContent" class="hidden">
+                <div class="kayit-stats">
+                    <span>📊 Toplam: <span id="kgTotalCount">0</span></span>
+                    <span>✅ Seçilen: <span id="kgSelectedCount">0</span></span>
+                    <span>❌ Kalan: <span id="kgUnselectedCount">0</span></span>
+                </div>
+                <div class="kayit-buttons" id="kgButtonGroup"></div>
             </div>
-            <div class="kayit-buttons" id="kgButtonGroup"></div>
+            <button type="button" class="kayit-bar-toggle" onclick="toggleKayitBar(this)">▼</button>
         </div>
         <div class="kayit-dashboard" id="kgDashboard"></div>
     </div>
