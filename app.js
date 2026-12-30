@@ -565,7 +565,13 @@ const BOTTOM_TAB_TITLES = {
     depo: 'Depo',
     operatorAtamalari: 'Operatör Atamaları'
 };
-const WINDOW_TAB = new URLSearchParams(location.search).get('pencere');
+const WINDOW_TAB = new URLSearchParams(locatconst WINDOW_TAB = new URLSearchParams(location.search).get('pencere');
+
+function toggleKayitBar(btn) {
+    const content = document.getElementById('kayitBarContent');
+    const gizli = content.classList.toggle('hidden');
+    btn.textContent = gizli ? '▼' : '▲';
+}ion.search).get('pencere');
 
 let activeBottomTab = null;
 let bottomTabSourceEl = null;
