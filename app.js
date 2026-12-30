@@ -2120,8 +2120,11 @@ window.addEventListener('DOMContentLoaded', () => {
 
     closeModal('loginModal');
 
-    if (WINDOW_TAB && BOTTOM_TAB_SCREENS[WINDOW_TAB]) {
+        if (WINDOW_TAB && BOTTOM_TAB_SCREENS[WINDOW_TAB]) {
         document.getElementById('bottomTabBar').style.display = 'none';
+        document.querySelector('.top-banner').style.display = 'none';
+        document.body.style.paddingTop = '0';
+        document.body.style.paddingBottom = '0';
         navigateTo(WINDOW_TAB);
         return;
     }
